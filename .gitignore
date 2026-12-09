@@ -1,0 +1,13 @@
+# Build outputs
+java-linux/build/
+windows-dotnet/bin/
+windows-dotnet/obj/
+dist/
+output/
+*.class
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
