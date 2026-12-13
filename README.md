@@ -74,3 +74,20 @@ publish-windows.bat
 
 ## License
 MIT (see `LICENSE`).
+
+<!-- PLATAFORMAS:INICIO -->
+## Plataformas: Windows · Android (APK) · Termux y espejo GitHub <-> GitLab
+
+| Plataforma | Versión en este repo | Uso |
+|---|---|---|
+| Linux | Programa principal del repo (`windows-dotnet/NavantiaScraper.csproj`) | Ejecuta el programa como indica el README principal |
+| Windows | `windows/navantia-contact-finder.cmd` / `windows/navantia-contact-finder.ps1`, o el proyecto .NET: `windows-dotnet/NavantiaScraper.csproj` | `powershell -ExecutionPolicy Bypass -File windows\navantia-contact-finder.ps1 --list` · `windows\navantia-contact-finder.cmd` |
+| Android (APK) | `android/navantia-contact-finder.apk` (WebView + puente a Termux) | Instala el APK y pulsa «Ejecutar en Termux» (requiere Termux de F-Droid) |
+| Termux | `termux/navantia-contact-finder.sh` | `bash termux/navantia-contact-finder.sh --install` · `bash termux/navantia-contact-finder.sh --list` · `bash termux/navantia-contact-finder.sh --run 1` |
+
+- **Espejo bidireccional automático:** GitHub: https://github.com/BENDER35/navantia-contact-finder · GitLab: https://gitlab.com/BENDER_5000/navantia-contact-finder
+- GitLab → GitHub: *push mirror* nativo de GitLab (Settings → Repository → Mirroring) + respaldo `mirror-pull-gitlab.yml`.
+- GitHub → GitLab: workflow `mirror-to-gitlab.yml` + `scripts/mirror.sh --to gitlab` (sin `--force`; si diverge, avisa).
+- Verificar sin escribir: `bash scripts/mirror.sh --to gitlab --verify` y `bash scripts/mirror.sh --to github --verify`.
+- Detalle completo y comandos de compilación: [`PLATAFORMAS.md`](PLATAFORMAS.md).
+<!-- PLATAFORMAS:FIN -->
