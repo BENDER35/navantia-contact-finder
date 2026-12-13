@@ -1,0 +1,2 @@
+id;tipo;nombre;cargo_area;telefono;email;linkedin;direccion;horario;notas;fuente;email_verificacion
+S01;servicio;Navantia, S.A.;Atencion general;;;https://www.linkedin.com/company/navantia;;;Sin dataset propio (output/test-* son salidas del scraper con marcadores [email protected]). Sin correos @navantia.es en enviados.json. Datos estructurados por centro: paginas_amarillas_navantia_cadiz.;"https://www.navantia.es (web oficial; sin correo publicado localizado el 2026-12-13)";sin_correo_publicado

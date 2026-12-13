@@ -11,3 +11,7 @@ output/
 Thumbs.db
 .vscode/
 .idea/
+
+sos_out/
+__pycache__/
+*.class

@@ -1,0 +1,6 @@
+# Direcciones de correo temporales/extras para la opcion SOS
+# (--sos-source temporal). Una direccion por linea; las lineas con # se ignoran.
+# Si este fichero esta vacio, sos_email.py busca contactos en dominios
+# temporales conocidos (yopmail, guerrillamail, mailinator...) en la libreta
+# de Thunderbird. Pon aqui tus direcciones reales, por ejemplo:
+# una-direccion-en-yopmail.com
